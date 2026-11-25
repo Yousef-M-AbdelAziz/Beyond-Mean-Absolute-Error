@@ -1,7 +1,0 @@
-additional_losses: null
-batch_size: 12
-callbacks: null
-loss_fn: null
-lr: 0.005
-monitor: null
-num_workers: 0
